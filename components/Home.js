@@ -21,9 +21,9 @@ export default function Home({ sair }) {
 
     const fetchSorvetes = async () => {
       // IMPORTANTE: Troque 'SEU_IP_AQUI' pelo IP do seu computador!
-      const ip = "SEU_IP_AQUI"; 
-      // Se estiver usando o emulador do Android, pode tentar usar '10.0.2.2' no lugar do IP.
-      // const ip = "10.0.2.2";
+      // Se estiver usando o emulador do Android, pode usar '10.0.2.2'.
+      // Se estiver no seu celular, use o IP da sua máquina (ex: 192.168.0.10).
+      const ip = "192.168.56.167"; 
 
       try {
         const response = await fetch(`http://${ip}/PRETCC/api3.html`);
